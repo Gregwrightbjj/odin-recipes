@@ -1,0 +1,22 @@
+body {
+    /* Set the page background and default text color. */
+    background-color: #fff7ed;
+    color: #292524;
+
+    /* Use Arial when available and fall back to any sans-serif font. */
+    font-family: Arial, sans-serif;
+
+    /* Give lines of text a little more room. */
+    line-height: 1.6;
+}
+
+h1 {
+    /* Give the main heading its own color and size. */
+    color: #9a3412;
+    font-size: 2rem;
+}
+
+a {
+    /* Give all links the same blue text color. */
+    color: #075985;
+}
