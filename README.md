@@ -10,10 +10,20 @@ The homepage links to three recipes: lasagna, fried chicken, and veggie pizza. E
 
 ## How the files fit together
 
+Follow the Lasagna link. The homepage starts at the project root and goes into `recipes/`. The Lasagna page then starts inside `recipes/`, so its image must go up one directory before looking inside `images/`. Open Lasagna and click **Back to Home** to check both directions.
+
+| Starting page | Path the browser reads | Where it lands |
+| --- | --- | --- |
+| Homepage | `recipes/lasagna.html` | Lasagna recipe |
+| Lasagna | `../images/lasagna.jpg` | Photo of the dish |
+| Lasagna | `../index.html` | Homepage |
+
+
 ```text
 odin-recipes/
 ├── README.md
 ├── index.html
+├── style.css
 ├── images/
 │   ├── lasagna.jpg
 │   ├── fried-chicken-5.jpg
@@ -44,6 +54,6 @@ After deployment, I opened the live homepage, checked that all three recipe page
 
 Clone or download this repository, then open `index.html` in your browser. The project uses plain HTML, so you can open the file directly.
 
-## What comes next
+## Shared stylesheet
 
-This version focuses on HTML structure and navigation. I’ll revisit the project in a later Odin lesson to style it with CSS.
+The homepage loads `style.css` from its own folder. Each recipe page uses `../style.css` to go up one folder and load that same file. Edit the shared stylesheet and reload the homepage and a recipe page to see the new style in both places.
