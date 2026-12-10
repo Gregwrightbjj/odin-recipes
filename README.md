@@ -52,7 +52,15 @@ After deployment, I opened the live homepage, checked that all three recipe page
 
 ## Open it locally
 
-Clone or download this repository, then open `index.html` in your browser. The project uses plain HTML, so you can open the file directly.
+Clone or download this repository. From the project folder in Ubuntu WSL, run:
+
+```bash
+# Open the homepage in Windows. Expect the Odin Recipes heading and links
+# to lasagna, fried chicken, and veggie pizza.
+explorer.exe "$(wslpath -w "$PWD/index.html")"
+```
+
+Open **Lasagna**, check that its photo and numbered steps appear, then select **Back to Home**. If you get a file-not-found error, recheck the relative path from the file containing the link. The table above shows which links go into a subfolder and which use `../` to go up one folder.
 
 ## Shared stylesheet
 
