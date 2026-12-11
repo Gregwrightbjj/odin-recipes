@@ -6,6 +6,10 @@ I built Odin Recipes for [Project: Recipes](https://www.theodinproject.com/lesso
 
 ## Visual walkthrough
 
+![Odin Recipes homepage showing links for Lasagna, Fried Chicken, and Veggie Pizza](docs/screenshots/recipes-browser.png)
+
+**How to read it.** Pick one of the links to open its recipe. Use **Home** on the recipe page to return to this screen.
+
 Click **Lasagna**, look for the ingredients and steps, then use **Home** to return. [Open the project walkthrough](https://github.com/Gregwrightbjj/Full_Stack/blob/main/PROJECT_CHEAT_SHEETS/odin-recipes.md)
 
 ## What I built
