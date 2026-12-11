@@ -4,6 +4,10 @@ I built Odin Recipes for [Project: Recipes](https://www.theodinproject.com/lesso
 
 [View the live site](https://gregwrightbjj.github.io/odin-recipes/)
 
+## Visual walkthrough
+
+Click **Lasagna**, look for the ingredients and steps, then use **Home** to return. [Open the project walkthrough](https://github.com/Gregwrightbjj/Full_Stack/blob/main/PROJECT_CHEAT_SHEETS/odin-recipes.md)
+
 ## What I built
 
 The homepage links to three recipes: lasagna, fried chicken, and veggie pizza. Each recipe page includes a photo of the finished dish, a short description, an ingredient list, numbered cooking instructions, and a **Back to Home** link.
