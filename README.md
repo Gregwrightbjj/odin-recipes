@@ -44,6 +44,8 @@ odin-recipes/
 
 The homepage uses a relative path like `recipes/lasagna.html` to reach a recipe. From inside `recipes/`, the Home link uses `../index.html` to go up one folder and return to the homepage. The recipe images use the same `../` pattern to reach the `images/` folder.
 
+**What you just did.** You made a round trip with two file paths. **Lasagna** opens a page inside `recipes/`. **Home** on that page takes the browser up one folder to `index.html`, so a visitor can get back without using the browser’s Back button.
+
 ## What I practiced
 
 - Writing the HTML boilerplate for each page and organizing content with headings and paragraphs.
@@ -69,6 +71,15 @@ explorer.exe "$(wslpath -w "$PWD/index.html")"
 ```
 
 Open **Lasagna**, check that its photo and numbered steps appear, then select **Back to Home**. If you get a file-not-found error, recheck the relative path from the file containing the link. The table above shows which links go into a subfolder and which use `../` to go up one folder.
+
+## If you get stuck
+
+| What you see | What it means | What to check first |
+| --- | --- | --- |
+| **Lasagna** opens a missing page. | The browser could not find the recipe at the link's address. | From the homepage, check that the link points to `recipes/lasagna.html` and the file uses that exact spelling. |
+| The recipe opens, but **Home** fails. | The browser may be looking for the homepage inside `recipes/`. | On the recipe page, check for `../index.html`. The `../` goes up one folder before opening the file. |
+
+**How to read it.** Follow one link each way. The homepage and recipe page start in different folders, so their paths start from different places.
 
 ## Shared stylesheet
 
