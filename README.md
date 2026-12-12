@@ -1,4 +1,4 @@
-# Odin Recipes
+# Project 01 · Odin Recipes
 
 I built Odin Recipes for [Project: Recipes](https://www.theodinproject.com/lessons/foundations-recipes), the first project in the HTML Foundations section of The Odin Project’s Foundations course. The goal was to use HTML to build a small website that visitors can navigate from page to page.
 
