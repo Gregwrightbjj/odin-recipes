@@ -46,6 +46,8 @@ The homepage uses a relative path like `recipes/lasagna.html` to reach a recipe.
 
 **What you just did.** You made a round trip with two file paths. **Lasagna** opens a page inside `recipes/`. **Home** on that page takes the browser up one folder to `index.html`, so a visitor can get back without using the browser’s Back button.
 
+**Why Odin starts with plain HTML.** First make the homepage and the three recipe pages work with HTML. Click Lasagna, then return Home. If that works before the stylesheet is linked, you’ve checked that the files and links work on their own. The stylesheet later changes how they look. Odin also suggests trying the build yourself before opening finished student solutions, so you get to make the choices about headings, paths, and file order.
+
 ## What I practiced
 
 - Writing the HTML boilerplate for each page and organizing content with headings and paragraphs.
@@ -70,7 +72,11 @@ Clone or download this repository. From the project folder in Ubuntu WSL, run:
 explorer.exe "$(wslpath -w "$PWD/index.html")"
 ```
 
+**What these commands do.** WSL translates the HTML file’s path. Windows opens the file in the associated browser.
+
 Open **Lasagna**, check that its photo and numbered steps appear, then select **Back to Home**. If you get a file-not-found error, recheck the relative path from the file containing the link. The table above shows which links go into a subfolder and which use `../` to go up one folder.
+
+**Follow one example.** Click **Lasagna** and read the new address. The browser starts at the homepage and goes one folder down to `recipes/lasagna.html`. When you click **Back to Home**, the starting point is now inside `recipes/`. The `../` in `../index.html` goes up one folder before opening the homepage.
 
 ## If you get stuck
 
