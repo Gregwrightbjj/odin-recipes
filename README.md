@@ -90,3 +90,7 @@ Open **Lasagna**, check that its photo and numbered steps appear, then select **
 ## Shared stylesheet
 
 The homepage loads `style.css` from its own folder. Each recipe page uses `../style.css` to go up one folder and load that same file. Edit the shared stylesheet and reload the homepage and a recipe page to see the new style in both places.
+
+## What you just did
+
+You connected the homepage and recipe pages in both directions, then gave the pages one shared stylesheet. Clicking **Lasagna → Back to Home** proves each link starts in the right folder. The ingredients use bullets and the cooking steps use numbers, so the reader can tell what to gather and what to do first.
